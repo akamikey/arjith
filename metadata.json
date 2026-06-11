@@ -1,0 +1,6 @@
+{
+  "name": "Arjit Automation Tek",
+  "description": "Industrial Automation Training Institute specializing in PLC, HMI, SCADA, and Industrial Wiring practical training.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
